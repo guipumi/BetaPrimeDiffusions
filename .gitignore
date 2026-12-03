@@ -1,0 +1,9 @@
+.DS_Store
+*.aux
+*.log
+*.synctex.gz
+Rplots.pdf
+Dados_INMET/*.zip
+Dados_INMET/diario/
+Dados_INMET/cache/
+reproducibility/output/

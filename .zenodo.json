@@ -1,0 +1,11 @@
+{
+  "title": "Beta prime diffusions: code and data",
+  "upload_type": "software",
+  "description": "Code and data accompanying the paper 'Beta prime diffusions' by G. Pumi and T. S. Prass: estimation routines for beta prime diffusions based on optimal martingale estimating functions, Monte Carlo study, application to the daily mean wind speed at the INMET station A002 (Goiânia, Brazil), figures and a reproducibility script. Derived data are released under CC BY 4.0; the original hourly records belong to INMET.",
+  "creators": [
+    {"name": "Pumi, Guilherme", "affiliation": "Universidade Federal do Rio Grande do Sul"},
+    {"name": "Prass, Taiane Schaedler", "affiliation": "Universidade Federal do Rio Grande do Sul", "orcid": "0000-0003-3136-909X"}
+  ],
+  "license": "mit",
+  "keywords": ["beta prime distribution", "Jacobi diffusion", "stochastic differential equations", "martingale estimating functions"]
+}

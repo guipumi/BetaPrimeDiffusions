@@ -1,0 +1,21 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+parameter & estimate & se ($\hat S_n$) & se (sandwich) & 95\% CI ($\hat S_n$) \\
+\midrule
+$\mu$ & 0.9059 & 0.0128 & 0.0126 & [0.8808, 0.9311] \\
+$\phi$ & 16.318 & 0.774 & 0.751 & [14.800, 17.836] \\
+$\sigma$ & 0.2142 & 0.0053 & 0.0058 & [0.2038, 0.2245] \\
+$\alpha=\mu(1+\phi)$ & 15.689 & 0.661 & 0.665 & [14.394, 16.984] \\
+$\beta=\phi+2$ & 18.318 & 0.774 & 0.751 & [16.800, 19.836] \\
+\midrule
+$\sigma^2\Delta$ & 0.0459 & 0.0023 &    -- & [0.0414, 0.0503] \\
+$\lambda_1$ & 0.780 & 0.047 &   -- & [0.688, 0.871] \\
+half-life (days) & 0.889 & 0.053 &   -- & [0.784, 0.993] \\
+$e^{-\lambda_1\Delta}$ & 0.458 & 0.021 &   -- & [0.417, 0.500] \\
+\bottomrule
+\end{tabular}
+\caption{Estimates for the deseasonalized daily mean wind speed (Goi\^ania, 2021--2025, $n=1686$ pairs, $\Delta=1$ day) from the optimal estimating function with $J=2$. se: standard error from $\hat S_n^{-1}/n$ and from the sandwich estimator (parameters only); the lower block is obtained by the delta method from $\hat S_n^{-1}/n$.}\label{tab:appest}
+\end{table}

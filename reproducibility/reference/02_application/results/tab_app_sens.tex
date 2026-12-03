@@ -1,0 +1,16 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+specification & $n$ & $\hat\alpha$ & $\hat\beta$ & $\hat\sigma$ & $p_1$ & $p_2$ & $p_3$ & $p_4$ \\
+\midrule
+No seasonal adjustment & 1686 & 14.60 & 17.14 & 0.2100 & 0.020 & 0.482 & 0.018 & 0.506 \\
+2 harmonics & 1686 & 15.53 & 18.14 & 0.2136 & 0.038 & 0.064 & 0.336 & 0.668 \\
+4 harmonics & 1686 & 15.75 & 18.38 & 0.2143 & 0.044 & 0.080 & 0.252 & 0.870 \\
+3 harmonics (baseline) & 1686 & 15.69 & 18.32 & 0.2142 & 0.044 & 0.076 & 0.240 & 0.860 \\
+2016-2020, 3 harmonics & 1819 & 16.76 & 15.49 & 0.1978 & 0.242 & 0.030 & 0.716 & 0.016 \\
+\bottomrule
+\end{tabular}
+\caption{Sensitivity of the estimates to the treatment of seasonality and to the period. $p_j$: bootstrap $p$-value ($C_p$ statistic, $B=500$) of the D\'omínguez--Lobato test applied to $r_j$.}\label{tab:appsens}
+\end{table}
