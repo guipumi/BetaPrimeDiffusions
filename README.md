@@ -1,10 +1,12 @@
-# Beta prime diffusions: code and data
+# Diffusions on the positive half-line with beta prime invariant law: eigenfunction expansions and martingale estimating functions: code and data
 
 Code and data accompanying the paper
 
-> G. Pumi and T. S. Prass. *Beta prime diffusions*. (manuscript)
+> G. Pumi. *Diffusions on the positive half-line with beta prime invariant law: eigenfunction expansions and martingale estimating functions*. (manuscript)
 
 The paper constructs diffusion processes on (0, ∞) whose invariant law is the beta prime distribution, obtained from Jacobi diffusions through the odds transformation, studies their probabilistic properties, and estimates the parameters of discretely observed data with an optimal martingale estimating function. This repository contains everything needed to reproduce the figures, the Monte Carlo study and the application of the paper.
+
+Archived version: <https://doi.org/10.5281/zenodo.24769071> (Zenodo; this DOI always resolves to the latest version).
 
 ## Contents
 
@@ -51,4 +53,4 @@ Please cite the paper and this repository (see `CITATION.cff`; the DOI of the ar
 
 ## Authors
 
-Guilherme Pumi and Taiane Schaedler Prass, Universidade Federal do Rio Grande do Sul, Brazil.
+Guilherme Pumi, Universidade Federal do Rio Grande do Sul, Brazil.
